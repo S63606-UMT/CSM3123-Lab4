@@ -1,3 +1,5 @@
+Disclaimer: This is a codelab by google. I used this to learn persist data using Room. I put it here for my lab in the course CSM3123 Native Dev.
+
 Inventory app
 ==================================
 
